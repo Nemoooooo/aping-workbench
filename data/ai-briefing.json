@@ -1,8 +1,13 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27 21:51",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-11-27** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 产品/应用（1 条）\n\n- **Nvidia hits pause on chip shipments to Southeast Asia**  \n  Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, T…  \n  🔗 https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/\n\n\n## 其他（5 条）\n\n- **Android’s DIY widgets are a bit of vibe-coding fun**  \n  Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm abo…  \n  🔗 https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini\n\n- **42 state AGs are trying to stop Character.AI from selling users’ chats**  \n  A coalition of 42 state attorneys general is trying to prevent Character.AI from selling o…  \n  🔗 https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats\n\n- **Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future**  \n  Last year, Google filed a patent for a system called My Channel that's designed to create …  \n  🔗 https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent\n\n- **FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space**  \n  In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 milli…  \n  🔗 https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers\n\n- **Nothing offers a full look at its AI earbuds and charging case**  \n  Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their…  \n  🔗 https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal\n",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28 20:48",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-11-28** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **Anthropic denies that Claude is ‘trained to sabotage work’**  \n  Anthropic has been trying to address accusations that the company’s chatbot Claude is sabo…  \n  🔗 https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n\n\n## 产品/应用（1 条）\n\n- **OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’**  \n  After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.…  \n  🔗 https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n\n\n## 其他（5 条）\n\n- **Samsung is testing a feature that changes the angle of photos you’ve already taken**  \n  Android Authority found code in the beta for One UI 9.5 referring to a feature called Reco…  \n  🔗 https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera\n\n- **Android’s DIY widgets are a bit of vibe-coding fun**  \n  Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm abo…  \n  🔗 https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini\n\n- **42 state AGs are trying to stop Character.AI from selling users’ chats**  \n  A coalition of 42 state attorneys general is trying to prevent Character.AI from selling o…  \n  🔗 https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats\n\n- **Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future**  \n  Last year, Google filed a patent for a system called My Channel that's designed to create …  \n  🔗 https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent\n\n- **FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space**  \n  In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 milli…  \n  🔗 https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers\n",
   "items": [
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "title_zh": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "title_zh": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -49,19 +54,14 @@
       "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive"
     },
     {
-      "title": "Tidal will start banning AI-generated music next month",
-      "title_zh": "Tidal will start banning AI-generated music next month",
-      "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title_zh": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     },
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "title_zh": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "title_zh": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "title_zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
     }
   ]
 }
