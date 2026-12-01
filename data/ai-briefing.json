@@ -1,8 +1,48 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29 21:11",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-11-29** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **Anthropic denies that Claude is ‘trained to sabotage work’**  \n  Anthropic has been trying to address accusations that the company’s chatbot Claude is sabo…  \n  🔗 https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n\n\n## 其他（5 条）\n\n- **Samsung is testing a feature that changes the angle of photos you’ve already taken**  \n  Android Authority found code in the beta for One UI 9.5 referring to a feature called Reco…  \n  🔗 https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera\n\n- **Android’s DIY widgets are a bit of vibe-coding fun**  \n  Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm abo…  \n  🔗 https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini\n\n- **42 state AGs are trying to stop Character.AI from selling users’ chats**  \n  A coalition of 42 state attorneys general is trying to prevent Character.AI from selling o…  \n  🔗 https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats\n\n- **Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future**  \n  Last year, Google filed a patent for a system called My Channel that's designed to create …  \n  🔗 https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent\n\n- **FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space**  \n  In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 milli…  \n  🔗 https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers\n",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 03:39",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-01** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.**  \n  OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchboo…  \n  🔗 https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/\n\n\n## 产品/应用（3 条）\n\n- **OpenAI countersues Apple for allegedly stealing trade secrets**  \n  Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI ha…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit\n\n- **Apple’s improving Siri AI responses through licensing deals with several news publishers**  \n  Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commerci…  \n  🔗 https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc\n\n- **Amazon launches AI office apps to challenge Microsoft and Google**  \n  Amazon has introduced a new suite of office apps for documents, spreadsheets, and slidesho…  \n  🔗 https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides\n\n\n## 其他（5 条）\n\n- **Anthropic says its AI hasn’t broken current encryption standards**  \n  Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis post…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world\n\n- **The College Board says SAT test taker data was breached with help from AI**  \n  The College Board says it suffered a data breach that exposed the names and email addresse…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach\n\n- **Anthropic’s CEO is still calling for someone to put the brakes on AI**  \n  Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown\n\n- **Now Jensen Huang says Nvidia will get tough on AI export controls**  \n  Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, t…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance\n\n- **Jensen Huang scheduled to testify before Congress this week**  \n  Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress th…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week\n",
   "items": [
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "title_zh": "Anthropic says its AI hasn’t broken current encryption standards",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "title_zh": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "title_zh": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+    },
+    {
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "title_zh": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+    },
+    {
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "title_zh": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+    },
+    {
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "title_zh": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+    },
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "title_zh": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "title_zh": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    },
     {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "title_zh": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -14,54 +54,14 @@
       "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
     },
     {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "title_zh": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "title_zh": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
     },
     {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "title_zh": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
-    },
-    {
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "title_zh": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
-    },
-    {
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "title_zh": "Nothing offers a full look at its AI earbuds and charging case",
-      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal"
-    },
-    {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "title_zh": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
-    },
-    {
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "title_zh": "Has vibe coding made open source the new normal for synths?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware"
-    },
-    {
-      "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "title_zh": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology"
-    },
-    {
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "title_zh": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive"
-    },
-    {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "title_zh": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "title_zh": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "title_zh": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
     }
   ]
 }
