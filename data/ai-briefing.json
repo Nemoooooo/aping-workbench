@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03 15:43",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-03** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **Google says its new Gemini 4 voice model is faster — and can speak before you do**  \n  Google is launching Gemini 4 Live, the latest version of its voice AI model that the compa…  \n  🔗 https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\n\n- **Anthropic seemed poised to end privacy — then its research dropped**  \n  For days, the AI world's rumor mill has been running rampant - not about alleged Chinese s…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped\n\n\n## 产品/应用（1 条）\n\n- **Muse Charm launches this week, and it’s going on sale today**  \n  Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one righ…  \n  🔗 https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date\n\n\n## 其他（5 条）\n\n- **Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption**  \n  An alliance of major US tech giants is calling for organizations to swiftly adopt advanced…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement\n\n- **Instagram bans ‘unlabeled realistic AI content’ from recommendations**  \n  Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes i…  \n  🔗 https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked\n\n- **OpenAI just dropped the cost of Dots by $80 a month**  \n  OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning t…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign\n\n- **Google makes it easier to find your favorite websites in Search, Discover, and AI Mode**  \n  Google is rolling out Search updates that aim to surface more of your preferred websites a…  \n  🔗 https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries\n\n- **Will Congress hunt Jensen Huang for sport?**  \n  It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue t…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics\n",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 21:25",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-04** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **OpenAI is restricting its independent evaluators, Apollo Research exec says**  \n  OpenAI's pilot for hosting independent evaluators in its lab is already running into compl…  \n  🔗 https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n\n\n## 产品/应用（1 条）\n\n- **OpenAI slapped with a human rights complaint over its climate pollution**  \n  OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hung…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\n\n\n## 其他（5 条）\n\n- **Trump is flip-flopping on Jensen Huang — or is he?**  \n  President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday …  \n  🔗 https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n\n- **DoorDash systems were hacked using ‘automated AI tools’**  \n  DoorDash has revealed a data breach that exposed the address and contact information of it…  \n  🔗 https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\n\n- **AI video can now reframe reality, making it harder than ever to tell what’s real**  \n  AI-generated video isn't real. But how would you feel about a video that started with real…  \n  🔗 https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat\n\n- **Silicon Valley, is this your king?**  \n  You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress\n\n- **Rumors of the encryption AI apocalypse keep coming**  \n  The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare C…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors\n",
   "items": [
     {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "title_zh": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "title_zh": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
     },
     {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "title_zh": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "title_zh": "DoorDash systems were hacked using ‘automated AI tools’",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     },
     {
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "title_zh": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "title_zh": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
     {
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "title_zh": "OpenAI just dropped the cost of Dots by $80 a month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+      "title": "Silicon Valley, is this your king?",
+      "title_zh": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
     },
     {
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "title_zh": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "title_zh": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
     },
     {
-      "title": "Will Congress hunt Jensen Huang for sport?",
-      "title_zh": "Will Congress hunt Jensen Huang for sport?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "title_zh": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
     },
     {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "title_zh": "Google will allow you to opt out of AI training without losing your search history",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "title_zh": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
     },
     {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "title_zh": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+      "title": "My AI shopping agent failed me on Black Friday",
+      "title_zh": "My AI shopping agent failed me on Black Friday",
+      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
     },
     {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "title_zh": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+      "title": "LinkedIn still has a ton of AI posts",
+      "title_zh": "LinkedIn still has a ton of AI posts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
     },
     {
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "title_zh": "Muse Charm launches this week, and it’s going on sale today",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "title_zh": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
     },
     {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "title_zh": "Dew’s new web browser is an Arc alternative with AI agents",
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "title_zh": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     },
     {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "title_zh": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "title_zh": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
     }
   ]
 }
