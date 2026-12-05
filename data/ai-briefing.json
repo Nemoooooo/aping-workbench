@@ -1,8 +1,18 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04 21:25",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-04** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **OpenAI is restricting its independent evaluators, Apollo Research exec says**  \n  OpenAI's pilot for hosting independent evaluators in its lab is already running into compl…  \n  🔗 https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n\n\n## 产品/应用（1 条）\n\n- **OpenAI slapped with a human rights complaint over its climate pollution**  \n  OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hung…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\n\n\n## 其他（5 条）\n\n- **Trump is flip-flopping on Jensen Huang — or is he?**  \n  President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday …  \n  🔗 https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n\n- **DoorDash systems were hacked using ‘automated AI tools’**  \n  DoorDash has revealed a data breach that exposed the address and contact information of it…  \n  🔗 https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\n\n- **AI video can now reframe reality, making it harder than ever to tell what’s real**  \n  AI-generated video isn't real. But how would you feel about a video that started with real…  \n  🔗 https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat\n\n- **Silicon Valley, is this your king?**  \n  You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress\n\n- **Rumors of the encryption AI apocalypse keep coming**  \n  The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare C…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors\n",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05 21:12",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-05** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 产品/应用（1 条）\n\n- **OpenAI slapped with a human rights complaint over its climate pollution**  \n  OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hung…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\n\n\n## 其他（5 条）\n\n- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography**  \n  OpenAI and Anthropic released a joint statement saying they had separately identified weak…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n\n- **How to train your robot, with Odyssey CEO Oliver Cameron**  \n  We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent confere…  \n  🔗 https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation\n\n- **Trump is flip-flopping on Jensen Huang — or is he?**  \n  President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday …  \n  🔗 https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n\n- **DoorDash systems were hacked using ‘automated AI tools’**  \n  DoorDash has revealed a data breach that exposed the address and contact information of it…  \n  🔗 https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\n\n- **AI video can now reframe reality, making it harder than ever to tell what’s real**  \n  AI-generated video isn't real. But how would you feel about a video that started with real…  \n  🔗 https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat\n",
   "items": [
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title_zh": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "title_zh": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
     {
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
       "title_zh": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -44,24 +54,14 @@
       "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
     },
     {
-      "title": "LinkedIn still has a ton of AI posts",
-      "title_zh": "LinkedIn still has a ton of AI posts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title_zh": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     },
     {
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "title_zh": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "title_zh": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "title_zh": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title_zh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     }
   ]
 }
