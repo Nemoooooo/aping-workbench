@@ -1,8 +1,23 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05 21:12",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-05** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 产品/应用（1 条）\n\n- **OpenAI slapped with a human rights complaint over its climate pollution**  \n  OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hung…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\n\n\n## 其他（5 条）\n\n- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography**  \n  OpenAI and Anthropic released a joint statement saying they had separately identified weak…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n\n- **How to train your robot, with Odyssey CEO Oliver Cameron**  \n  We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent confere…  \n  🔗 https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation\n\n- **Trump is flip-flopping on Jensen Huang — or is he?**  \n  President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday …  \n  🔗 https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n\n- **DoorDash systems were hacked using ‘automated AI tools’**  \n  DoorDash has revealed a data breach that exposed the address and contact information of it…  \n  🔗 https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\n\n- **AI video can now reframe reality, making it harder than ever to tell what’s real**  \n  AI-generated video isn't real. But how would you feel about a video that started with real…  \n  🔗 https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat\n",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06 21:09",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-06** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 产品/应用（1 条）\n\n- **Apple could build an App Store for AI agents**  \n  We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to int…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store\n\n\n## 其他（5 条）\n\n- **YouTube is demonetizing AI music**  \n  YouTube is demonetizing AI-generated music across its platforms. The move comes after othe…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music\n\n- **Brooklyn art space faces backlash after hosting Palantir holiday party**  \n  Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash a…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party\n\n- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography**  \n  OpenAI and Anthropic released a joint statement saying they had separately identified weak…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n\n- **How to train your robot, with Odyssey CEO Oliver Cameron**  \n  We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent confere…  \n  🔗 https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation\n\n- **Trump is flip-flopping on Jensen Huang — or is he?**  \n  President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday …  \n  🔗 https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n",
   "items": [
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "title_zh": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "title_zh": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "title_zh": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    },
     {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "title_zh": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -39,29 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
     },
     {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "title_zh": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title_zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
     },
     {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "title_zh": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
-    },
-    {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "title_zh": "My AI shopping agent failed me on Black Friday",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "title_zh": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "title_zh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title_zh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
     }
   ]
 }
