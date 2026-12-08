@@ -1,8 +1,18 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06 21:09",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-06** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 产品/应用（1 条）\n\n- **Apple could build an App Store for AI agents**  \n  We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to int…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store\n\n\n## 其他（5 条）\n\n- **YouTube is demonetizing AI music**  \n  YouTube is demonetizing AI-generated music across its platforms. The move comes after othe…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music\n\n- **Brooklyn art space faces backlash after hosting Palantir holiday party**  \n  Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash a…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party\n\n- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography**  \n  OpenAI and Anthropic released a joint statement saying they had separately identified weak…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n\n- **How to train your robot, with Odyssey CEO Oliver Cameron**  \n  We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent confere…  \n  🔗 https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation\n\n- **Trump is flip-flopping on Jensen Huang — or is he?**  \n  President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday …  \n  🔗 https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 02:51",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-08** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 产品/应用（1 条）\n\n- **Apple could build an App Store for AI agents**  \n  We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to int…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store\n\n\n## 政策/行业（1 条）\n\n- **Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up**  \n  DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese g…  \n  🔗 https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n\n\n## 其他（5 条）\n\n- **Nvidia, Microsoft, and OpenAI team up to connect AI agents**  \n  OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\n\n- **Welcome to the age of AI paranoia**  \n  Hollywood has increasingly embraced AI, but many people have made it clear that they won't…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia\n\n- **YouTube is demonetizing AI music**  \n  YouTube is demonetizing AI-generated music across its platforms. The move comes after othe…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music\n\n- **Brooklyn art space faces backlash after hosting Palantir holiday party**  \n  Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash a…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party\n\n- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography**  \n  OpenAI and Anthropic released a joint statement saying they had separately identified weak…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n",
   "items": [
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "title_zh": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "title_zh": "Welcome to the age of AI paranoia",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+    },
     {
       "title": "Apple could build an App Store for AI agents",
       "title_zh": "Apple could build an App Store for AI agents",
@@ -44,24 +54,14 @@
       "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
     {
-      "title": "Silicon Valley, is this your king?",
-      "title_zh": "Silicon Valley, is this your king?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title_zh": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
     },
     {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "title_zh": "Rumors of the encryption AI apocalypse keep coming",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-    },
-    {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "title_zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "title_zh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "title_zh": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
     }
   ]
 }
