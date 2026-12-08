@@ -1,8 +1,48 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08 02:51",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-08** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 产品/应用（1 条）\n\n- **Apple could build an App Store for AI agents**  \n  We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to int…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store\n\n\n## 政策/行业（1 条）\n\n- **Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up**  \n  DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese g…  \n  🔗 https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n\n\n## 其他（5 条）\n\n- **Nvidia, Microsoft, and OpenAI team up to connect AI agents**  \n  OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\n\n- **Welcome to the age of AI paranoia**  \n  Hollywood has increasingly embraced AI, but many people have made it clear that they won't…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia\n\n- **YouTube is demonetizing AI music**  \n  YouTube is demonetizing AI-generated music across its platforms. The move comes after othe…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music\n\n- **Brooklyn art space faces backlash after hosting Palantir holiday party**  \n  Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash a…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party\n\n- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography**  \n  OpenAI and Anthropic released a joint statement saying they had separately identified weak…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n",
+  "generated_at": "2026-12-08 23:57",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-08** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **Anthropic blocks Claude from cybersecurity research that could crack encryption**  \n  Anthropic will now prevent Claude from developing new or improved ways to break cryptograp…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research\n\n\n## 产品/应用（1 条）\n\n- **DOJ links Megaspeed to alleged Nvidia chip smuggling**  \n  The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed…  \n  🔗 https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj\n\n\n## 其他（5 条）\n\n- **Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it**  \n  Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington…  \n  🔗 https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\n\n- **Canva’s new AI agent can design across its entire platform**  \n  Canva says it is upgrading its platform with a new AI agent that has a deeper understandin…  \n  🔗 https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch\n\n- **Google’s Nano Banana 3 AI image generator can match your custom style**  \n  Google is announcing its new Nano Banana 3 image model today alongside an updated image ge…  \n  🔗 https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator\n\n- **Nothing’s Ear Note is a meeting recorder in a nice pair of headphones**  \n  The AI gadget era might still be a ways off, but there is one type of product that's alrea…  \n  🔗 https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones\n\n- **The Verge’s 2026 in review**  \n  2026 was a year worth remembering, for better or worse. Over the next month, The Verge wil…  \n  🔗 https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables\n",
   "items": [
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "title_zh": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "title_zh": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "title_zh": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "title_zh": "Canva’s new AI agent can design across its entire platform",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "title_zh": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+    },
+    {
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "title_zh": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "title_zh": "The Verge’s 2026 in review",
+      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "title_zh": "New York Times sues SpaceX over Grok copyright infringement",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+    },
     {
       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "title_zh": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
@@ -14,54 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
     },
     {
-      "title": "Apple could build an App Store for AI agents",
-      "title_zh": "Apple could build an App Store for AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "title_zh": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
     },
     {
-      "title": "YouTube is demonetizing AI music",
-      "title_zh": "YouTube is demonetizing AI music",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-    },
-    {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "title_zh": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "title_zh": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "title_zh": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "title_zh": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "title_zh": "DoorDash systems were hacked using ‘automated AI tools’",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "title_zh": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "title_zh": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "title_zh": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title_zh": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
     }
   ]
 }
