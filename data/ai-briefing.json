@@ -1,8 +1,33 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 23:57",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-08** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **Anthropic blocks Claude from cybersecurity research that could crack encryption**  \n  Anthropic will now prevent Claude from developing new or improved ways to break cryptograp…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research\n\n\n## 产品/应用（1 条）\n\n- **DOJ links Megaspeed to alleged Nvidia chip smuggling**  \n  The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed…  \n  🔗 https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj\n\n\n## 其他（5 条）\n\n- **Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it**  \n  Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington…  \n  🔗 https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\n\n- **Canva’s new AI agent can design across its entire platform**  \n  Canva says it is upgrading its platform with a new AI agent that has a deeper understandin…  \n  🔗 https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch\n\n- **Google’s Nano Banana 3 AI image generator can match your custom style**  \n  Google is announcing its new Nano Banana 3 image model today alongside an updated image ge…  \n  🔗 https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator\n\n- **Nothing’s Ear Note is a meeting recorder in a nice pair of headphones**  \n  The AI gadget era might still be a ways off, but there is one type of product that's alrea…  \n  🔗 https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones\n\n- **The Verge’s 2026 in review**  \n  2026 was a year worth remembering, for better or worse. Over the next month, The Verge wil…  \n  🔗 https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables\n",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 03:59",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-10** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others**  \n  OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persist…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations\n\n- **Google is rolling out its Gemini AI agent for work**  \n  Google is now globally rolling out the Gemini agent, a work-focused AI agent that can acco…  \n  🔗 https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis\n\n- **Anthropic blocks Claude from cybersecurity research that could crack encryption**  \n  Anthropic will now prevent Claude from developing new or improved ways to break cryptograp…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research\n\n\n## 产品/应用（1 条）\n\n- **DOJ links Megaspeed to alleged Nvidia chip smuggling**  \n  The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed…  \n  🔗 https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj\n\n\n## 其他（5 条）\n\n- **Matthew Prince’s security warning has turned X into crypto vs. Cloudflare**  \n  Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community a…  \n  🔗 https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare\n\n- **The transition to post-quantum cryptography is urgent but confusing**  \n  The security of much of the internet rests on the assumption that some mathematical proble…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing\n\n- **New York governor says she made ‘over 500’ reforms with the help of AI**  \n  New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms\n\n- **Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it**  \n  Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington…  \n  🔗 https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\n\n- **Canva’s new AI agent can design across its entire platform**  \n  Canva says it is upgrading its platform with a new AI agent that has a deeper understandin…  \n  🔗 https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch\n",
   "items": [
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "title_zh": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "title_zh": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "title_zh": "The transition to post-quantum cryptography is urgent but confusing",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "title_zh": "Google is rolling out its Gemini AI agent for work",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "title_zh": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+    },
     {
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "title_zh": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -29,39 +54,14 @@
       "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
     },
     {
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "title_zh": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "title_zh": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
     },
     {
-      "title": "The Verge’s 2026 in review",
-      "title_zh": "The Verge’s 2026 in review",
-      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
-    },
-    {
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "title_zh": "New York Times sues SpaceX over Grok copyright infringement",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
-    },
-    {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "title_zh": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
-    },
-    {
-      "title": "Welcome to the age of AI paranoia",
-      "title_zh": "Welcome to the age of AI paranoia",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
-    },
-    {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "title_zh": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
-    },
-    {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "title_zh": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "title_zh": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
     }
   ]
 }
