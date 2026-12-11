@@ -1,8 +1,38 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10 03:59",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-10** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others**  \n  OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persist…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations\n\n- **Google is rolling out its Gemini AI agent for work**  \n  Google is now globally rolling out the Gemini agent, a work-focused AI agent that can acco…  \n  🔗 https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis\n\n- **Anthropic blocks Claude from cybersecurity research that could crack encryption**  \n  Anthropic will now prevent Claude from developing new or improved ways to break cryptograp…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research\n\n\n## 产品/应用（1 条）\n\n- **DOJ links Megaspeed to alleged Nvidia chip smuggling**  \n  The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed…  \n  🔗 https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj\n\n\n## 其他（5 条）\n\n- **Matthew Prince’s security warning has turned X into crypto vs. Cloudflare**  \n  Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community a…  \n  🔗 https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare\n\n- **The transition to post-quantum cryptography is urgent but confusing**  \n  The security of much of the internet rests on the assumption that some mathematical proble…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing\n\n- **New York governor says she made ‘over 500’ reforms with the help of AI**  \n  New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms\n\n- **Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it**  \n  Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington…  \n  🔗 https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\n\n- **Canva’s new AI agent can design across its entire platform**  \n  Canva says it is upgrading its platform with a new AI agent that has a deeper understandin…  \n  🔗 https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch\n",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 06:27",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-11** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（4 条）\n\n- **The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude**  \n  Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and …  \n  🔗 https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\n\n- **Google’s new Gemini transcription models are built right into the app**  \n  Google is launching two new AI models for audio transcription, and they'll be available to…  \n  🔗 https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model\n\n- **OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others**  \n  OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persist…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations\n\n- **Google is rolling out its Gemini AI agent for work**  \n  Google is now globally rolling out the Gemini agent, a work-focused AI agent that can acco…  \n  🔗 https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis\n\n\n## 产品/应用（2 条）\n\n- **Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling**  \n  Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to…  \n  🔗 https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\n\n- **Here is Jensen Huang’s plan to stop Nvidia chip diversion**  \n  The embattled Nvidia CEO testified in Congress for the third time this month.…  \n  🔗 https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/\n\n\n## 其他（5 条）\n\n- **Cryptography for normies**  \n  Last week, the federal government said that AI companies had found weaknesses in some of t…  \n  🔗 https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai\n\n- **Meet the man who designed Anthropic’s wild corporate structure**  \n  Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropi…  \n  🔗 https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei\n\n- **I wore Google’s trendy new AI glasses for a week**  \n  Earlier this week, I stood outside of the New York Public Library, yelling over the blare …  \n  🔗 https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on\n\n- **Matthew Prince’s security warning has turned X into crypto vs. Cloudflare**  \n  Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community a…  \n  🔗 https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare\n\n- **The transition to post-quantum cryptography is urgent but confusing**  \n  The security of much of the internet rests on the assumption that some mathematical proble…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing\n",
   "items": [
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "title_zh": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "title_zh": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "title_zh": "Google’s new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    },
+    {
+      "title": "Cryptography for normies",
+      "title_zh": "Cryptography for normies",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+    },
+    {
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "title_zh": "Meet the man who designed Anthropic’s wild corporate structure",
+      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "title_zh": "I wore Google’s trendy new AI glasses for a week",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+    },
     {
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "title_zh": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -24,44 +54,14 @@
       "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
     },
     {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "title_zh": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "title_zh": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
     },
     {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "title_zh": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-    },
-    {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "title_zh": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-    },
-    {
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "title_zh": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-    },
-    {
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "title_zh": "Canva’s new AI agent can design across its entire platform",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
-    },
-    {
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "title_zh": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "title_zh": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "title_zh": "Nvidia just issued a slew of new warnings about problems with its business",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "title_zh": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
     }
   ]
 }
