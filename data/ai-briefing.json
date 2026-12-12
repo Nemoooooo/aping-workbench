@@ -1,8 +1,38 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11 06:27",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-11** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（4 条）\n\n- **The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude**  \n  Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and …  \n  🔗 https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\n\n- **Google’s new Gemini transcription models are built right into the app**  \n  Google is launching two new AI models for audio transcription, and they'll be available to…  \n  🔗 https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model\n\n- **OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others**  \n  OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persist…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations\n\n- **Google is rolling out its Gemini AI agent for work**  \n  Google is now globally rolling out the Gemini agent, a work-focused AI agent that can acco…  \n  🔗 https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis\n\n\n## 产品/应用（2 条）\n\n- **Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling**  \n  Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to…  \n  🔗 https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\n\n- **Here is Jensen Huang’s plan to stop Nvidia chip diversion**  \n  The embattled Nvidia CEO testified in Congress for the third time this month.…  \n  🔗 https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/\n\n\n## 其他（5 条）\n\n- **Cryptography for normies**  \n  Last week, the federal government said that AI companies had found weaknesses in some of t…  \n  🔗 https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai\n\n- **Meet the man who designed Anthropic’s wild corporate structure**  \n  Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropi…  \n  🔗 https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei\n\n- **I wore Google’s trendy new AI glasses for a week**  \n  Earlier this week, I stood outside of the New York Public Library, yelling over the blare …  \n  🔗 https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on\n\n- **Matthew Prince’s security warning has turned X into crypto vs. Cloudflare**  \n  Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community a…  \n  🔗 https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare\n\n- **The transition to post-quantum cryptography is urgent but confusing**  \n  The security of much of the internet rests on the assumption that some mathematical proble…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing\n",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 06:25",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-12** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **OpenAI says GPT-6.3 Astra now natively understands video and audio**  \n  OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the co…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\n\n- **The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude**  \n  Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and …  \n  🔗 https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\n\n- **Google’s new Gemini transcription models are built right into the app**  \n  Google is launching two new AI models for audio transcription, and they'll be available to…  \n  🔗 https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model\n\n\n## 产品/应用（1 条）\n\n- **Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling**  \n  Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to…  \n  🔗 https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\n\n\n## 其他（5 条）\n\n- **Google’s SynthID Detector is checking for C2PA metadata now**  \n  Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instanc…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video\n\n- **The minimalist phones are starting to figure it out**  \n  For more than a decade now, the team building the Light Phone has been hearing the same bi…  \n  🔗 https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore\n\n- **Meta’s Muse Charm is a little too cute**  \n  The Muse Charm lives up to its name: It is charming. But after using it for a week, I can'…  \n  🔗 https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review\n\n- **Elizabeth Warren is sharpening her knives for the AI industry**  \n  Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Ban…  \n  🔗 https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang\n\n- **After outcry, Chamberlain decides it doesn’t own your data**  \n  On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property\n",
   "items": [
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "title_zh": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "title_zh": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "title_zh": "The minimalist phones are starting to figure it out",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "title_zh": "Meta’s Muse Charm is a little too cute",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "title_zh": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "title_zh": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+    },
     {
       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "title_zh": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -24,44 +54,14 @@
       "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
     },
     {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "title_zh": "Meet the man who designed Anthropic’s wild corporate structure",
-      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "title_zh": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
     },
     {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "title_zh": "I wore Google’s trendy new AI glasses for a week",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "title_zh": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "title_zh": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
-    },
-    {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "title_zh": "The transition to post-quantum cryptography is urgent but confusing",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "title_zh": "Google is rolling out its Gemini AI agent for work",
-      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-    },
-    {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "title_zh": "Nvidia’s stock gives back its Huang bump entirely",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "title_zh": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "title_zh": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
     }
   ]
 }
