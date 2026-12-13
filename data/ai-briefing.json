@@ -1,8 +1,23 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12 06:25",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-12** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **OpenAI says GPT-6.3 Astra now natively understands video and audio**  \n  OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the co…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\n\n- **The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude**  \n  Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and …  \n  🔗 https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\n\n- **Google’s new Gemini transcription models are built right into the app**  \n  Google is launching two new AI models for audio transcription, and they'll be available to…  \n  🔗 https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model\n\n\n## 产品/应用（1 条）\n\n- **Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling**  \n  Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to…  \n  🔗 https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\n\n\n## 其他（5 条）\n\n- **Google’s SynthID Detector is checking for C2PA metadata now**  \n  Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instanc…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video\n\n- **The minimalist phones are starting to figure it out**  \n  For more than a decade now, the team building the Light Phone has been hearing the same bi…  \n  🔗 https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore\n\n- **Meta’s Muse Charm is a little too cute**  \n  The Muse Charm lives up to its name: It is charming. But after using it for a week, I can'…  \n  🔗 https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review\n\n- **Elizabeth Warren is sharpening her knives for the AI industry**  \n  Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Ban…  \n  🔗 https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang\n\n- **After outcry, Chamberlain decides it doesn’t own your data**  \n  On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property\n",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 05:06",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-13** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **Researchers derailed AI cyberattacks with video games**  \n  Security firm Tracebit demonstrated that, in some cases, video games could distract AI age…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games\n\n- **OpenAI says GPT-6.3 Astra now natively understands video and audio**  \n  OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the co…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\n\n- **The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude**  \n  Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and …  \n  🔗 https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\n\n\n## 其他（5 条）\n\n- **OpenAI’s new water and power numbers are missing the big picture**  \n  OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, no…  \n  🔗 https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures\n\n- **AI fan films have none of their low-budget predecessors’ human charm**  \n  Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitatio…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman\n\n- **Google’s SynthID Detector is checking for C2PA metadata now**  \n  Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instanc…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video\n\n- **The minimalist phones are starting to figure it out**  \n  For more than a decade now, the team building the Light Phone has been hearing the same bi…  \n  🔗 https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore\n\n- **Meta’s Muse Charm is a little too cute**  \n  The Muse Charm lives up to its name: It is charming. But after using it for a week, I can'…  \n  🔗 https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review\n",
   "items": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "title_zh": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "title_zh": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "title_zh": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+    },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "title_zh": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -39,29 +54,14 @@
       "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
     },
     {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "title_zh": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title_zh": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
     },
     {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "title_zh": "Google’s new Gemini transcription models are built right into the app",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-    },
-    {
-      "title": "Cryptography for normies",
-      "title_zh": "Cryptography for normies",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "title_zh": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "title_zh": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title_zh": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     }
   ]
 }
