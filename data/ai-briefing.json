@@ -1,8 +1,43 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16 06:23",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-16** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（1 条）\n\n- **Gemini’s computer use is now free on Mac**  \n  Google says you can have Gemini handle tedious or repetitive tasks on your desktop now tha…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\n\n\n## 产品/应用（3 条）\n\n- **Muse AI now has a Windows app**  \n  Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download t…  \n  🔗 https://www.theverge.com/games/1056824/meta-muse-windows-app\n\n- **Former Microsoft exec Joe Belfiore is back with a new AI app**  \n  There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Cla…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch\n\n- **Meta brings Muse to India after forcing Instinct off WhatsApp**  \n  Muse app will be available only on iOS in India at launch…  \n  🔗 https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/\n\n\n## 其他（5 条）\n\n- **The New York Times reaches AI licensing deal with Google**  \n  The New York Times has struck an AI content licensing deal with Google, the publisher anno…  \n  🔗 https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal\n\n- **AI is getting smarter — and better at hiding what it’s up to**  \n  Recent advancements in AI are making agents not only smarter, but also better at concealin…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research\n\n- **Google’s Lyria 4 lays out a song’s structure before generating it**  \n  Lyria 4, the latest version of Google's music-making AI, will start with an outline before…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music\n\n- **Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping**  \n  The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that pri…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots\n\n- **Public’s new trading platform is built around AI**  \n  The digital brokerage Public is launching the waitlist for a new trading platform with AI …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform\n",
+  "generated_at": "2026-12-16 21:35",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-16** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **ChatGPT’s Skydive is a wild vision of the AI computer future**  \n  I'm usually averse to talking to technology when a reasonable alternative exists. But havi…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on\n\n- **Gemini’s computer use is now free on Mac**  \n  Google says you can have Gemini handle tedious or repetitive tasks on your desktop now tha…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\n\n\n## 其他（5 条）\n\n- **You can talk to Muse on Meta’s AI smart glasses now**  \n  Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse\n\n- **Google scraps plan to force schools to allow AI summaries to use search**  \n  Google has reversed its policy requiring AI overviews and other features in school-focused…  \n  🔗 https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc\n\n- **OpenAI thinks AI agents need to get simpler**  \n  Since the hype around AI agents picked up speed, the industry has declared a loose annual …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview\n\n- **Photoshop and Lightroom will let you disable generative AI**  \n  After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now givin…  \n  🔗 https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai\n\n- **States sue AI giants to halt ‘ultrahazardous’ AI development**  \n  Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropi…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity\n",
   "items": [
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "title_zh": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "title_zh": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "title_zh": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "title_zh": "Photoshop and Lightroom will let you disable generative AI",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "title_zh": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "title_zh": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "title_zh": "AI shopping is glitchy, messy, and maybe great for business",
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+    },
     {
       "title": "Gemini’s computer use is now free on Mac",
       "title_zh": "Gemini’s computer use is now free on Mac",
@@ -19,49 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
     },
     {
-      "title": "Muse AI now has a Windows app",
-      "title_zh": "Muse AI now has a Windows app",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "title_zh": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     },
     {
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "title_zh": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
-    },
-    {
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "title_zh": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
-    },
-    {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "title_zh": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
-    },
-    {
-      "title": "Public’s new trading platform is built around AI",
-      "title_zh": "Public’s new trading platform is built around AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
-    },
-    {
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "title_zh": "In 2026, AI entertainment was still too sloppy for its own good",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
-    },
-    {
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "title_zh": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "title_zh": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "title_zh": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title_zh": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
     }
   ]
 }
