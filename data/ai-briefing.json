@@ -1,8 +1,23 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16 21:35",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-16** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **ChatGPT’s Skydive is a wild vision of the AI computer future**  \n  I'm usually averse to talking to technology when a reasonable alternative exists. But havi…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on\n\n- **Gemini’s computer use is now free on Mac**  \n  Google says you can have Gemini handle tedious or repetitive tasks on your desktop now tha…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\n\n\n## 其他（5 条）\n\n- **You can talk to Muse on Meta’s AI smart glasses now**  \n  Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse\n\n- **Google scraps plan to force schools to allow AI summaries to use search**  \n  Google has reversed its policy requiring AI overviews and other features in school-focused…  \n  🔗 https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc\n\n- **OpenAI thinks AI agents need to get simpler**  \n  Since the hype around AI agents picked up speed, the industry has declared a loose annual …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview\n\n- **Photoshop and Lightroom will let you disable generative AI**  \n  After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now givin…  \n  🔗 https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai\n\n- **States sue AI giants to halt ‘ultrahazardous’ AI development**  \n  Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropi…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity\n",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 18:15",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-17** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **You can use Claude to dictate text in other apps and websites now**  \n  A new quick write beta feature in the Claude desktop app lets you have the AI type in text…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation\n\n- **ChatGPT’s Skydive is a wild vision of the AI computer future**  \n  I'm usually averse to talking to technology when a reasonable alternative exists. But havi…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on\n\n\n## 产品/应用（2 条）\n\n- **Lovable now lets you vibe-code native iOS and Android apps**  \n  The AI app builder is expanding beyond web apps, helping users create, test, and submit na…  \n  🔗 https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/\n\n- **Meta’s Muse wants to be the voice of your app**  \n  The same model powering Muse's voice interactions is now available to developers.…  \n  🔗 https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/\n\n\n## 其他（5 条）\n\n- **Signal’s Meredith Whittaker warns AI could end private messaging within two years**  \n  Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonpro…  \n  🔗 https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption\n\n- **Who’s responsible for what an AI agent does with your money? No one’s sure**  \n  Over the past few months, financial institutions including Citibank, Bank of America, and …  \n  🔗 https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law\n\n- **You can talk to Muse on Meta’s AI smart glasses now**  \n  Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse\n\n- **Google scraps plan to force schools to allow AI summaries to use search**  \n  Google has reversed its policy requiring AI overviews and other features in school-focused…  \n  🔗 https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc\n\n- **OpenAI thinks AI agents need to get simpler**  \n  Since the hype around AI agents picked up speed, the industry has declared a loose annual …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview\n",
   "items": [
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "title_zh": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "title_zh": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "title_zh": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    },
     {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
       "title_zh": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -39,29 +54,14 @@
       "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "title_zh": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "title_zh": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "title_zh": "The New York Times reaches AI licensing deal with Google",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-    },
-    {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "title_zh": "AI is getting smarter — and better at hiding what it’s up to",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "title_zh": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "title_zh": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "title_zh": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
     }
   ]
 }
