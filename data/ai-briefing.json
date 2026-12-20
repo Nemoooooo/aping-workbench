@@ -1,8 +1,13 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19 17:29",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-19** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（4 条）\n\n- **ChatGPT’s Skydive voice control is now on Windows**  \n  OpenAI just launched its Skydive voice control mode for computers on macOS earlier this we…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n\n- **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’**  \n  Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discov…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses\n\n- **People are going viral turning GPT-6.3 Astra into a surveillance machine**  \n  From guessing PINs and reading lips to reconstructing shredded documents and deciphering h…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine\n\n- **You can use Claude to dictate text in other apps and websites now**  \n  A new quick write beta feature in the Claude desktop app lets you have the AI type in text…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation\n\n\n## 产品/应用（1 条）\n\n- **EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension**  \n  The digital rights group also introduced a free browser extension that removes AI-generate…  \n  🔗 https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n\n\n## 其他（5 条）\n\n- **The year AI got better, and the backlash got worse**  \n  Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where …  \n  🔗 https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\n\n- **Of course AI can’t make GTA VI**  \n  The biggest and most influential piece of culture from this year is notable in large part …  \n  🔗 https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games\n\n- **Our favorite Installer things of 2026**  \n  Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in …  \n  🔗 https://www.theverge.com/tech/1059462/best-things-installer-2026\n\n- **FTC and DOJ say that reverse acquihires need to go through antitrust review**  \n  Deals where one company acquires both talent and technology from another have become commo…  \n  🔗 https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust\n\n- **Meta’s massive AI data center is putting Congress’ new permitting law to the test**  \n  To power Meta's planned data center in rural Louisiana, local utility Entergy wants to bui…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law\n",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20 17:38",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-20** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **ChatGPT’s Skydive voice control is now on Windows**  \n  OpenAI just launched its Skydive voice control mode for computers on macOS earlier this we…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n\n- **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’**  \n  Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discov…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses\n\n- **People are going viral turning GPT-6.3 Astra into a surveillance machine**  \n  From guessing PINs and reading lips to reconstructing shredded documents and deciphering h…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine\n\n\n## 其他（5 条）\n\n- **OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics**  \n  OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a ch…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\n\n- **The year AI got better, and the backlash got worse**  \n  Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where …  \n  🔗 https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\n\n- **Of course AI can’t make GTA VI**  \n  The biggest and most influential piece of culture from this year is notable in large part …  \n  🔗 https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games\n\n- **Our favorite Installer things of 2026**  \n  Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in …  \n  🔗 https://www.theverge.com/tech/1059462/best-things-installer-2026\n\n- **FTC and DOJ say that reverse acquihires need to go through antitrust review**  \n  Deals where one company acquires both talent and technology from another have become commo…  \n  🔗 https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust\n",
   "items": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "title_zh": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
     {
       "title": "The year AI got better, and the backlash got worse",
       "title_zh": "The year AI got better, and the backlash got worse",
@@ -49,19 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "title_zh": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "title_zh": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "title_zh": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "title_zh": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "title_zh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     }
   ]
 }
