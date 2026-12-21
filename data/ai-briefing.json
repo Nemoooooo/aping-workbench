@@ -1,8 +1,33 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20 17:38",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-20** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **ChatGPT’s Skydive voice control is now on Windows**  \n  OpenAI just launched its Skydive voice control mode for computers on macOS earlier this we…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n\n- **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’**  \n  Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discov…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses\n\n- **People are going viral turning GPT-6.3 Astra into a surveillance machine**  \n  From guessing PINs and reading lips to reconstructing shredded documents and deciphering h…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine\n\n\n## 其他（5 条）\n\n- **OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics**  \n  OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a ch…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\n\n- **The year AI got better, and the backlash got worse**  \n  Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where …  \n  🔗 https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\n\n- **Of course AI can’t make GTA VI**  \n  The biggest and most influential piece of culture from this year is notable in large part …  \n  🔗 https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games\n\n- **Our favorite Installer things of 2026**  \n  Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in …  \n  🔗 https://www.theverge.com/tech/1059462/best-things-installer-2026\n\n- **FTC and DOJ say that reverse acquihires need to go through antitrust review**  \n  Deals where one company acquires both talent and technology from another have become commo…  \n  🔗 https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust\n",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 21:32",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-21** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（4 条）\n\n- **Anthropic debuts new models with controversial restrictions on AI research**  \n  On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - a…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions\n\n- **OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry**  \n  Months after OpenAI revamped security controls on testing AI models after one of its proje…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift\n\n- **ChatGPT’s Skydive voice control is now on Windows**  \n  OpenAI just launched its Skydive voice control mode for computers on macOS earlier this we…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n\n- **Anthropic releases new Sonnet and Opus models with enhanced 3D skills**  \n  Pricing will remain the same for both models.…  \n  🔗 https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/\n\n\n## 其他（5 条）\n\n- **Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI**  \n  This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome…  \n  🔗 https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic\n\n- **Instinct is the first AI agent given access to Amazon listings**  \n  Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon l…  \n  🔗 https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration\n\n- **When we look at AI all we see is ourselves**  \n  Most of the time, when people talk about AI, the only thing they see is themselves. It is …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know\n\n- **OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics**  \n  OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a ch…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\n\n- **The year AI got better, and the backlash got worse**  \n  Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where …  \n  🔗 https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\n",
   "items": [
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "title_zh": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "title_zh": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "title_zh": "Instinct is the first AI agent given access to Amazon listings",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "title_zh": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "title_zh": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "title_zh": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -29,39 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "title_zh": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "title_zh": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
     },
     {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "title_zh": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "title_zh": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "title_zh": "Congress found a guy they’re madder at than Jensen Huang",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "title_zh": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "title_zh": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "title_zh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "title_zh": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
     }
   ]
 }
