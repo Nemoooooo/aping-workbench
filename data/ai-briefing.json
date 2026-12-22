@@ -1,8 +1,28 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21 21:32",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-21** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（4 条）\n\n- **Anthropic debuts new models with controversial restrictions on AI research**  \n  On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - a…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions\n\n- **OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry**  \n  Months after OpenAI revamped security controls on testing AI models after one of its proje…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift\n\n- **ChatGPT’s Skydive voice control is now on Windows**  \n  OpenAI just launched its Skydive voice control mode for computers on macOS earlier this we…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n\n- **Anthropic releases new Sonnet and Opus models with enhanced 3D skills**  \n  Pricing will remain the same for both models.…  \n  🔗 https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/\n\n\n## 其他（5 条）\n\n- **Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI**  \n  This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome…  \n  🔗 https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic\n\n- **Instinct is the first AI agent given access to Amazon listings**  \n  Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon l…  \n  🔗 https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration\n\n- **When we look at AI all we see is ourselves**  \n  Most of the time, when people talk about AI, the only thing they see is themselves. It is …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know\n\n- **OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics**  \n  OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a ch…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\n\n- **The year AI got better, and the backlash got worse**  \n  Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where …  \n  🔗 https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\n",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 19:51",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-22** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **Anthropic debuts new models with controversial restrictions on AI research**  \n  On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - a…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions\n\n- **OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry**  \n  Months after OpenAI revamped security controls on testing AI models after one of its proje…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift\n\n\n## 产品/应用（1 条）\n\n- **Nvidia scandal propels Congress to crack down on chip exports**  \n  Congress has sent three chip export control bills to President Donald Trump's desk in the …  \n  🔗 https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia\n\n\n## 其他（5 条）\n\n- **Mathematicians challenge OpenAI to show their receipts**  \n  OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize\n\n- **Google admits AI search is making ‘far fewer people’ visit websites**  \n  Google has acknowledged that AI search features are actively reducing traffic to the publi…  \n  🔗 https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites\n\n- **Meta Muses can now talk to each other**  \n  Meta has given its Muse agents the ability to communicate and collaborate with each other …  \n  🔗 https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces\n\n- **Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI**  \n  This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome…  \n  🔗 https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic\n\n- **Instinct is the first AI agent given access to Amazon listings**  \n  Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon l…  \n  🔗 https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration\n",
   "items": [
+    {
+      "title": "Mathematicians challenge OpenAI to show their receipts",
+      "title_zh": "Mathematicians challenge OpenAI to show their receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "title_zh": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "title_zh": "Meta Muses can now talk to each other",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "title_zh": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
     {
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "title_zh": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -34,34 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "title_zh": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "title_zh": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "title_zh": "Of course AI can’t make GTA VI",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "title_zh": "Our favorite Installer things of 2026",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "title_zh": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "title_zh": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "title_zh": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "title_zh": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
     }
   ]
 }
