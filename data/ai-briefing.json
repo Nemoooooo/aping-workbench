@@ -1,8 +1,28 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23 19:30",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-23** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **Anthropic’s AI models could get better at evading oversight, safety researchers warn**  \n  Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards\n\n- **Claude is refusing to do a ton of math now**  \n  On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intel…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now\n\n\n## 其他（5 条）\n\n- **Friend’s AI pendant is now $999 per month**  \n  AI wearables and their subscription services are rarely cheap given their niche appeal, bu…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999\n\n- **Meta is glasslighting me on smart glasses privacy**  \n  Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out …  \n  🔗 https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses\n\n- **No human in the loop**  \n  Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liem…  \n  🔗 https://www.theverge.com/features/1055139/no-human-in-the-loop\n\n- **This $99 phone has a vibe-codable OS**  \n  Using AI to code your own custom apps is slowly taking off, and now there's a phone that l…  \n  🔗 https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os\n\n- **Grammarly settles lawsuit from authors over its AI ‘expert review’ feature**  \n  Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement\n",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 19:26",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-24** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（4 条）\n\n- **OpenAI resumes testing model that wrote poetry and held a wedding**  \n  OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident\n\n- **Anthropic’s AI models could get better at evading oversight, safety researchers warn**  \n  Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards\n\n- **Claude is refusing to do a ton of math now**  \n  On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intel…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now\n\n- **Popular to-do app Things now works with ChatGPT and Claude**  \n  Users can now ask their preferred AI assistant to create to-dos, organize projects, and ma…  \n  🔗 https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/\n\n\n## 其他（5 条）\n\n- **Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul**  \n  Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with n…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update\n\n- **Meta employees knew AI answers might ‘drive traffic away from publishers’**  \n  An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta direc…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\n\n- **The night sky is not your server farm**  \n  Everyone hates data centers. Or at least everyone hates having data centers near them. But…  \n  🔗 https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky\n\n- **Friend’s AI pendant is now $999 per month**  \n  AI wearables and their subscription services are rarely cheap given their niche appeal, bu…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999\n\n- **Meta is glasslighting me on smart glasses privacy**  \n  Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out …  \n  🔗 https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses\n",
   "items": [
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "title_zh": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "title_zh": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "title_zh": "The night sky is not your server farm",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "title_zh": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
     {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "title_zh": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -34,34 +54,14 @@
       "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
     },
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "title_zh": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      "title": "Why tech made us feel insane this year",
+      "title_zh": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "title_zh": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "title_zh": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-    },
-    {
-      "title": "Meta Muses can now talk to each other",
-      "title_zh": "Meta Muses can now talk to each other",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "title_zh": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "title_zh": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "title_zh": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     }
   ]
 }
