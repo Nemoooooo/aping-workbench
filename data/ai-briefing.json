@@ -1,8 +1,28 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28 23:15",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-28** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **OpenAI resumes testing model that wrote poetry and held a wedding**  \n  OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident\n\n- **Anthropic’s AI models could get better at evading oversight, safety researchers warn**  \n  Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they …  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards\n\n\n## 其他（5 条）\n\n- **Trump refuses to sign tougher AI export control bill — but will let it become law**  \n  President Donald Trump says he won't sign an export control bill limiting China's access t…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n\n- **I’m ready to hand my inbox over to AI**  \n  I never want to look directly into my email inbox ever again. I delete the emails, then th…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents\n\n- **The year AI broke our faith in the written world**  \n  AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers…  \n  🔗 https://www.theverge.com/tech/1062023/pangram-ai-writing-2026\n\n- **The AI race to where?**  \n  Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enou…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win\n\n- **Jensen Huang and the dark side of the founder myth**  \n  It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I w…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth\n",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 20:40",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-29** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **Claude’s office suite is a logical step toward workplace slopification**  \n  Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claud…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop\n\n- **Anthropic removes Claude feature that silently scanned your devices**  \n  Anthropic has removed an intrusive module from the Claude Desktop app that was used to sil…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\n\n\n## 其他（5 条）\n\n- **PlayStation has been training AI on your personal data for months**  \n  Sony may have been using personal data it automatically collects from PlayStation accounts…  \n  🔗 https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\n\n- **A guide to Congress’ big plans for Big Tech**  \n  Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation…  \n  🔗 https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers\n\n- **Trump refuses to sign tougher AI export control bill — but will let it become law**  \n  President Donald Trump says he won't sign an export control bill limiting China's access t…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n\n- **I’m ready to hand my inbox over to AI**  \n  I never want to look directly into my email inbox ever again. I delete the emails, then th…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents\n\n- **The year AI broke our faith in the written world**  \n  AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers…  \n  🔗 https://www.theverge.com/tech/1062023/pangram-ai-writing-2026\n",
   "items": [
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "title_zh": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "title_zh": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "title_zh": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "title_zh": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "title_zh": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -34,34 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "title_zh": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "title_zh": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     },
     {
-      "title": "The night sky is not your server farm",
-      "title_zh": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "title_zh": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "title_zh": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "title_zh": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "title_zh": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "title_zh": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
     }
   ]
 }
