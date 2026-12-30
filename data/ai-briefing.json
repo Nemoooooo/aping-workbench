@@ -1,8 +1,33 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29 20:40",
-  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-29** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（2 条）\n\n- **Claude’s office suite is a logical step toward workplace slopification**  \n  Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claud…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop\n\n- **Anthropic removes Claude feature that silently scanned your devices**  \n  Anthropic has removed an intrusive module from the Claude Desktop app that was used to sil…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\n\n\n## 其他（5 条）\n\n- **PlayStation has been training AI on your personal data for months**  \n  Sony may have been using personal data it automatically collects from PlayStation accounts…  \n  🔗 https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\n\n- **A guide to Congress’ big plans for Big Tech**  \n  Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation…  \n  🔗 https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers\n\n- **Trump refuses to sign tougher AI export control bill — but will let it become law**  \n  President Donald Trump says he won't sign an export control bill limiting China's access t…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n\n- **I’m ready to hand my inbox over to AI**  \n  I never want to look directly into my email inbox ever again. I delete the emails, then th…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents\n\n- **The year AI broke our faith in the written world**  \n  AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers…  \n  🔗 https://www.theverge.com/tech/1062023/pangram-ai-writing-2026\n",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 23:33",
+  "briefing_md": "# AI 动态每日简报\n\n> 生成日期：**2026-12-30** ｜ 来源：The Verge AI、TechCrunch AI（标题/摘要已译为中文，链接指向英文原文）\n\n> 每日 09:00 自动抓取全球 AI 领域最新动态，整理为简报。\n\n\n## 研究/模型（3 条）\n\n- **Google’s Gemini AI code breach is being investigated by the FBI**  \n  The FBI is reportedly investigating the cyberattack against Google that enabled hackers to…  \n  🔗 https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\n\n- **Claude’s office suite is a logical step toward workplace slopification**  \n  Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claud…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop\n\n- **Anthropic removes Claude feature that silently scanned your devices**  \n  Anthropic has removed an intrusive module from the Claude Desktop app that was used to sil…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\n\n\n## 产品/应用（1 条）\n\n- **Google pulls yet another Pixel AI feature that it hyped at launch**  \n  After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach…  \n  🔗 https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature\n\n\n## 其他（5 条）\n\n- **Nvidia funded an explosion of AI companies — now it might leave them hanging**  \n  Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developin…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing\n\n- **The year AI hacked it all**  \n  2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' histor…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic\n\n- **Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work**  \n  Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private e…  \n  🔗 https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording\n\n- **PlayStation has been training AI on your personal data for months**  \n  Sony may have been using personal data it automatically collects from PlayStation accounts…  \n  🔗 https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\n\n- **A guide to Congress’ big plans for Big Tech**  \n  Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation…  \n  🔗 https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers\n",
   "items": [
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title_zh": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "title_zh": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "title_zh": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "title_zh": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "title_zh": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
     {
       "title": "PlayStation has been training AI on your personal data for months",
       "title_zh": "PlayStation has been training AI on your personal data for months",
@@ -29,39 +54,14 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "title_zh": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "title_zh": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
     },
     {
-      "title": "The year AI broke our faith in the written world",
-      "title_zh": "The year AI broke our faith in the written world",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-    },
-    {
-      "title": "The AI race to where?",
-      "title_zh": "The AI race to where?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "title_zh": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "title_zh": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "title_zh": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "title_zh": "AI will get cheaper to use, and pricier to build, in 2027",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title_zh": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     }
   ]
 }
